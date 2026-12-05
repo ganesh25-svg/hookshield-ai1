@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f8fafc;
+  --bg-card: #ffffff;
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --border-subtle: #cbd5e1;
+}
+
+body {
+  background: var(--bg-page);
+  color: var(--text-main);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Senior-friendly accessible large text mode */
+.elder-large-mode {
+  font-size: 1.15rem;
+}
+
+.elder-large-mode h1 {
+  font-size: 2.35rem;
+}
+
+.elder-large-mode h2 {
+  font-size: 1.65rem;
+}
+
+.elder-large-mode button,
+.elder-large-mode input,
+.elder-large-mode textarea,
+.elder-large-mode select {
+  font-size: 1.1rem;
+}

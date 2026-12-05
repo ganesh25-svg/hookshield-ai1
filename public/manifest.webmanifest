@@ -1,0 +1,9 @@
+{
+  "name": "HookShield AI - Deepfake & Scam Shield",
+  "short_name": "HookShield",
+  "description": "Elder-friendly deepfake video, cloned voice, and scam hook detector with 2-level automated cybercrime reporting.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a"
+}
